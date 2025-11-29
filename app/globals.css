@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Shipping Management System Design System - Professional Logistics Theme */
+
+@layer base {
+  :root {
+    /* Core theme colors - Ultra Dark Theme */
+    --background: 140 20% 8%;
+    --foreground: 140 10% 95%;
+
+    --card: 140 40% 5%;
+    --card-foreground: 140 10% 95%;
+
+    --popover: 140 40% 5%;
+    --popover-foreground: 140 10% 95%;
+
+    /* Darker green primary */
+    --primary: 140 70% 30%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 140 70% 40%;
+
+    /* Darker secondary */
+    --secondary: 140 30% 8%;
+    --secondary-foreground: 140 10% 95%;
+
+    --muted: 140 30% 8%;
+    --muted-foreground: 140 10% 60%;
+
+    --accent: 140 30% 8%;
+    --accent-foreground: 140 10% 95%;
+
+    /* Status colors for logistics */
+    --success: 142 65% 35%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 85% 45%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Logistics status colors */
+    --status-pending: 38 85% 45%;
+    --status-in-transit: 140 70% 30%;
+    --status-delivered: 142 65% 35%;
+    --status-exception: 0 75% 50%;
+
+    --border: 140 30% 12%;
+    --input: 140 30% 12%;
+    --ring: 140 70% 30%;
+
+    --radius: 0.5rem;
+
+    /* Professional gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(140 70% 25%), hsl(140 70% 35%));
+    --gradient-success: linear-gradient(135deg, hsl(142 65% 30%), hsl(142 65% 40%));
+    --gradient-card: linear-gradient(145deg, hsl(140 40% 5%), hsl(140 35% 7%));
+    
+    /* Darker Shadows */
+    --shadow-card: 0 2px 4px 0 hsl(140 30% 2% / 0.6), 0 1px 3px -1px hsl(140 30% 2% / 0.5);
+    --shadow-elevated: 0 12px 20px -5px hsl(140 30% 2% / 0.6), 0 6px 8px -4px hsl(140 30% 2% / 0.5);
+    
+    /* Animations */
+    --transition-smooth: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Darker Sidebar variables */
+    --sidebar-background: 140 40% 4%;
+    --sidebar-foreground: 140 10% 95%;
+    --sidebar-primary: 140 70% 30%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 140 30% 8%;
+    --sidebar-accent-foreground: 140 10% 95%;
+    --sidebar-border: 140 30% 12%;
+    --sidebar-ring: 140 70% 30%;
+  }
+
+  .dark {
+    /* Ultra dark theme for dark mode preference */
+    --background: 140 50% 3%;
+    --foreground: 140 15% 98%;
+
+    --card: 140 50% 2%;
+    --card-foreground: 140 15% 98%;
+
+    --popover: 140 50% 2%;
+    --popover-foreground: 140 15% 98%;
+
+    --primary: 140 80% 25%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 140 40% 5%;
+    --secondary-foreground: 140 15% 98%;
+
+    --muted: 140 40% 5%;
+    --muted-foreground: 140 10% 65%;
+
+    --accent: 140 40% 5%;
+    --accent-foreground: 140 15% 98%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 35% 10%;
+    --input: 140 35% 10%;
+    --ring: 140 80% 25%;
+    
+    --sidebar-background: 140 50% 2%;
+    --sidebar-foreground: 140 15% 98%;
+    --sidebar-primary: 140 80% 25%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 140 40% 5%;
+    --sidebar-accent-foreground: 140 15% 98%;
+    --sidebar-border: 140 35% 10%;
+    --sidebar-ring: 140 80% 25%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
